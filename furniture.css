@@ -1,0 +1,41 @@
+*{
+  padding: 0px;
+  margin: 0px;
+  font-family: "Lato", sans-serif;
+}
+
+nav h1{
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.fimg{
+  height: 150px;
+  width: 150px;
+  border-radius: 50%;
+  border: solid 5px black;
+}
+
+.home-contents{
+ margin: 100px;
+ display: flex;
+ justify-content: space-around;
+}
+
+div h1,h3{
+  margin-bottom: 30px;
+  display: flex;
+  justify-content: center;
+}
+
+.bimg{
+  height: 300px;
+  width: 300px;
+}
+
+.main-contents{
+  margin: 100px ;
+  display: flex;
+  justify-content: space-around;
+}
